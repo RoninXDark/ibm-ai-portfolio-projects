@@ -1,0 +1,11 @@
+transformers
+langchain
+langchain-core
+langchain-classic
+langchain-huggingface
+sentence-transformers
+langchain-chroma
+chromadb
+docling
+langchain-google-genai
+jupyter

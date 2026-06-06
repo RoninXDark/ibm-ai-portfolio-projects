@@ -1,0 +1,5 @@
+torch
+granite-tsfm[notebooks]==0.3.3
+pandas<3
+matplotlib
+jupyter
